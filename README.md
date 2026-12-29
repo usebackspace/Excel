@@ -116,26 +116,26 @@
 
 Microsoft Excel is a spreadsheet program used to organize data, calculate numbers, create reports, charts, budgets, attendance sheets, invoices, and much more.
 
-Excel is like a smart digital notebook made of rows and columns.
+<strong>Excel is like a smart digital notebook made of rows and columns.</strong>
 
 ## 📘Row, Column and Cell.
 
-- Row:  
-  A row is a horizontal arrangement of cells in a worksheet. Rows are identified by numbers such as 1, 2, 3, etc.
+- <strong>Row:</strong>  
+  A row is a <strong>horizontal arrangement of cells </strong>in a worksheet. Rows are identified by numbers such as 1, 2, 3, etc.
 
-- Column:  
-  A column is a vertical arrangement of cells in a worksheet.  Columns are identified by letters such as A, B, C, etc.
+- <strong>Column:</strong>  
+  A column is a <strong>vertical arrangement of cells </strong>in a worksheet.  Columns are identified by letters such as A, B, C, etc.
 
-- Cell:  
-  A cell is the intersection point of a row and a column where data can be entered, stored, or edited. Each cell has a unique address, such as A1 or B5.
+- <strong>Cell:</strong>  
+  A cell is the <strong>intersection point of a row and a column where data can be entered, stored, or edited</strong>.<strong> Each cell has a unique address, such as A1 or B5.</strong>
 
 ## 📘Number of rows and columns:
 
-- Excel 2007 and later (including Excel 2010, 2013, 2016, 2019, 2021, and Microsoft 365):
+- <strong>Excel 2007 and later (including Excel 2010, 2013, 2016, 2019, 2021, and Microsoft 365):</strong>
 
-    - Rows: 1,048,576    Ctrl + ↓
+    - Rows: <strong>1,048,576    Ctrl + ↓</strong>
 
-    - Columns: 16,384    Ctrl + →
+    - Columns: <strong>16,384    Ctrl + →</strong>
 
     - Columns are labeled from A to XFD
 
@@ -149,25 +149,25 @@ Excel is like a smart digital notebook made of rows and columns.
 
 ## 📘Range of Cells:
 
-A range is a group of two or more selected cells in a worksheet. A range is identified by the addresses of the first and last cells separated by a colon (:).
+A range <strong>is a group of two or more selected cells</strong> in a worksheet. A<strong> range is identified by the addresses of the first and last cells separated by a colon (:).</strong>
 
-Example:
+<strong>Example:</strong>
 
-A1:C3 → all cells from column A to C and row 1 to 3
+<strong>A1:C3 → all cells from column A to C and row 1 to 3</strong>
 
 ## 📘Formula Bar:
 
-The formula bar is a bar located above the worksheet area that displays the contents or formula of the active cell. It is used to enter, edit, and view data or formulas in a cell.
+The formula bar is a bar located above the worksheet area that <strong>displays the contents or formula of the active cell. It is used to enter, edit, and view data or formulas in a cell.</strong>
 
-f2 → Edit Active Cell
+<strong>f2 → </strong>Edit Active Cell
 
 ## 📘Worksheet (Sheet):
 
-A worksheet, commonly called a sheet, is a single  spreadsheet page in an Excel workbook where data is entered, organized, and analyzed using rows and columns.
+A worksheet, <strong>commonly called a sheet</strong>, is a single  spreadsheet page in an Excel workbook where data is entered, organized, and analyzed using rows and columns.
 
-Each workbook can contain multiple worksheets, and every worksheet works independently.
+<strong>Each workbook can contain multiple worksheets, and every worksheet works independently.</strong>
 
-Shift + F11 →  Insert a new worksheet
+<strong>Shift + F11 → </strong> Insert a new worksheet
 
 ## 📘Fill Handle:
 
@@ -177,9 +177,9 @@ Shift + F11 →  Insert a new worksheet
 
 You will see a small + (plus sign) → that is the fill handle
 
-- Basically a Fill Handle is a tool to quickly copy data, formulas, or patterns by dragging.
+- Basically a Fill Handle is <strong>a tool to quickly copy data, formulas, or patterns by dragging.</strong>
 
-Examples:
+<strong>Examples:</strong>
 
 - Numbers: 1, 2 → becomes 3, 4, 5…
 
@@ -205,71 +205,99 @@ Examples:
 
 IF formula is used to check a condition and return one value if true and another value if false.
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =IF(logical_test, value_if_true, value_if_false)
 ```
 
+</strong>
+
 ### 📘IF with AND &amp; OR :
 
 ### 📘IF AND:
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =IF(AND(condition1, condition2), value_if_true, value_if_false)
 ```
 
+</strong>
+
 Example:
+
+<strong>
 
 ```excel
 =IF(AND(C2>=35,D2>=35,E2>=35),"Pass","Fail")
 ```
 
+</strong>
+
 ### 📘IF OR:
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =IF(OR(condition1, condition2), value_if_true, value_if_false)
 ```
 
+</strong>
+
 Example:
+
+<strong>
 
 ```excel
 =IF(OR(C2<35,D2<35,E2<35),"Fail","Pass")
 ```
 
-AND in IF → All conditions must be true to get TRUE result
+</strong>
 
-OR in IF → Any one condition true gives TRUE result
+<strong>AND in IF</strong> → All conditions must be true to get TRUE result
+
+<strong>OR in IF</strong> → Any one condition true gives TRUE result
 
 ## 📘Nested IF And IFS Function:
 
 ### 📘IF:
 
-A Nested IF means putting one IF function inside another IF.
+A Nested IF means <strong>putting one IF function inside another IF</strong>.
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =IF(condition1, value_if_true, IF(condition2, value_if_true, value_if_false))
 ```
 
+</strong>
+
 ### 📘IFS Function:
 
 IFS is a simpler and cleaner alternative for multiple conditions.
 
-Syntax
+<strong>Syntax</strong>
+
+<strong>
 
 ```excel
 =IFS(condition1, result1, condition2, result2,condition3, result3)
 ```
 
+</strong>
+
 ## 📘Conditional Formatting:
 
-Conditional Formatting is a feature that automatically changes the appearance of cells based on conditions or rules.
+Conditional Formatting <strong>is a feature that automatically changes the appearance of cells based on conditions or rules.</strong>
 
 - Highlight high or low values
 
@@ -279,7 +307,7 @@ Conditional Formatting is a feature that automatically changes the appearance of
 
 - Create dynamic reports
 
-Home → Conditional Formatting
+<strong>Home → Conditional Formatting</strong>
 
 ### 📘Types of Conditional Formatting:
 
@@ -325,7 +353,7 @@ Shows colored bars inside cells.
 
 Useful for comparing values visually.
 
-Example
+<strong>Example</strong>
 
 Sales:
 
@@ -339,7 +367,7 @@ Larger numbers show longer bars.
 
 ### 📘4. Color Scales
 
-Applies colors based on value intensity.
+<strong>Applies colors based on value intensity.</strong>
 
 Example:
 
@@ -365,7 +393,7 @@ Examples:
 
 - Ratings
 
-Example
+<strong>Example</strong>
 
 - Green arrow ↑ = High sales
 
@@ -381,7 +409,7 @@ You can use formulas to format cells dynamically.
 
 ## 📘Sorting in Excel:
 
-Sorting means arranging your data in a specific order so it becomes easier to read, analyze, and find information.
+Sorting means<strong> arranging your data in a specific order</strong> so it becomes easier to read, analyze, and find information.
 
 Sorting is like organizing books on a shelf:
 
@@ -393,7 +421,7 @@ Sorting is like organizing books on a shelf:
 
 - By price
 
-We will find Sorting option in Data Tab
+<strong>We will find Sorting option in Data Tab</strong>
 
 ### 📘Use of Sorting
 
@@ -407,7 +435,7 @@ We will find Sorting option in Data Tab
 
 - Prepare reports
 
-Examples:
+<strong>Examples:</strong>
 
 1. Sort employees by salary
 
@@ -417,15 +445,15 @@ Examples:
 
 4. Sort dates from oldest to newest
 
-Main types:
+<strong>Main types:</strong>
 
-- Ascending → A to Z, Smallest to Largest, Oldest to Newest
+- <strong>Ascending →</strong> A to Z, Smallest to Largest, Oldest to Newest
 
-- Descending → Z to A, Largest to Smallest, Newest to Oldest
+- <strong>Descending → </strong>Z to A, Largest to Smallest, Newest to Oldest
 
-Always select the entire dataset and ensure your table has headers before sorting.
+<strong>Always select the entire dataset and ensure your table has headers before sorting.</strong>
 
-Important:
+<strong>Important:</strong>
 
 In Custom Sorting Always Keep Headers tick on.
 
@@ -437,15 +465,15 @@ If the header is mixed with data, sorting becomes confusing.
 
 Arranges data from smallest to largest.
 
-For Text
+<strong>For Text</strong>
 
 - A → Z
 
-For Numbers
+<strong>For Numbers</strong>
 
 - Smallest → Largest
 
-For Dates
+<strong>For Dates</strong>
 
 - Oldest → Newest
 
@@ -453,21 +481,21 @@ For Dates
 
 Arranges data from largest to smallest.
 
-For Text
+<strong>For Text</strong>
 
 - Z → A
 
-For Numbers
+<strong>For Numbers</strong>
 
 - Largest → Smallest
 
-For Dates
+<strong>For Dates</strong>
 
 - Newest → Oldest
 
 ### 📘C. Custom Sort
 
-Custom Sort allows sorting based on multiple columns.
+Custom Sort <strong>allows sorting based on multiple columns.</strong>
 
 ### 📘D. Sort by Cell Color
 
@@ -483,31 +511,31 @@ Excel can sort based on these icons.
 
 ## 📘Filtering in Excel:
 
-Filtering is a feature in Excel that displays only the records that meet a specific condition and temporarily hides all other records.
+<strong>Filtering is a feature in Excel that displays only the records that meet a specific condition and temporarily hides all other records.</strong>
 
 Filtering does not delete any data. It only hides unwanted records.
 
-Example:
+<strong>Example:</strong>
 
-Imagine you have a class of 100 students, but you only want to see students from Grade 10. Instead of reading all 100 names, you use a filter to display only the Grade 10 students.
+Imagine you have a <strong>class of 100 students</strong>, but you <strong>only want to see students from Grade 10</strong>. Instead of reading all 100 names, you use a filter to display only the Grade 10 students.
 
-Steps to Apply Filter;
+<strong>Steps to Apply Filter;</strong>
 
-Step 1
+<strong>Step 1</strong>
 
 Select any cell or Whole Data in the data table.
 
-Step 2
+<strong>Step 2</strong>
 
 Click the Data tab.
 
-Step 3
+<strong>Step 3</strong>
 
 Click Filter.
 
-Small drop-down arrows will appear in each column heading.
+<strong>Small drop-down arrows will appear in each column heading.</strong>
 
-Shortcut: Ctrl+Shift+L  (On/Off)
+<strong>Shortcut: Ctrl+Shift+L  (On/Off)</strong>
 
 ### 📘Use Of Filters:
 
@@ -595,7 +623,7 @@ You can filter:
 
 You can filter several columns at once.
 
-| Sort | Filter |
+| <strong>Sort</strong> | <strong>Filter</strong> |
 | --- | --- |
 | Rearranges data | Hides unwanted rows |
 | Changes row order | Keeps row order |
@@ -603,13 +631,13 @@ You can filter several columns at once.
 
 ## 📘Data Validation:
 
-Data Validation in Excel is a feature that helps you control what users can enter into a cell. It prevents incorrect data, reduces errors, and makes worksheets more reliable.
+Data Validation in Excel is a feature that helps you <strong>control what users can enter into a cell</strong>. It prevents incorrect data, reduces errors, and makes worksheets more reliable.
 
 - If the entered data is correct → Excel accepts it.
 
 - If the entered data is incorrect → Excel shows an error message.
 
-Select the cell(s) → Go to the Data tab →Click Data Validation.
+<strong>Select the cell(s) → Go to the Data tab →Click Data Validation.</strong>
 
 ### 📘Advantages of Data Validation
 
@@ -625,16 +653,16 @@ This is where you decide what type of data is allowed.
 
 The Allow dropdown contains several options.
 
-| Validation Type | Purpose | Example |
+| <strong>Validation Type</strong> | <strong>Purpose</strong> | <strong>Example</strong> |
 | --- | --- | --- |
-| Any Value | No restriction | Any text or number |
-| Whole Number | Only integers | Age: 18–60 |
-| Decimal | Numbers with decimals | Price: 99.99 |
-| List | Drop-down choices | HR, Sales, IT |
-| Date | Restrict dates | Only dates in 2026 |
-| Time | Restrict times | 9:00 AM–6:00 PM |
-| Text Length | Limit characters | 10-digit phone number |
-| Custom | Formula-based rules | Only unique values |
+| <strong>Any Value</strong> | No restriction | Any text or number |
+| <strong>Whole Number</strong> | Only integers | Age: 18–60 |
+| <strong>Decimal</strong> | Numbers with decimals | Price: 99.99 |
+| <strong>List</strong> | Drop-down choices | HR, Sales, IT |
+| <strong>Date</strong> | Restrict dates | Only dates in 2026 |
+| <strong>Time</strong> | Restrict times | 9:00 AM–6:00 PM |
+| <strong>Text Length</strong> | Limit characters | 10-digit phone number |
+| <strong>Custom</strong> | Formula-based rules | Only unique values |
 
 ### 📘2. Input Message Tab:
 
@@ -670,35 +698,35 @@ It does not prevent entry.
 
 ## 📘Remove Duplicates :
 
-Remove Duplicates is an Excel feature that finds and deletes repeated (duplicate) data, keeping only the first occurrence.
+<strong>Remove Duplicates</strong> is an Excel feature that <strong>finds and deletes repeated (duplicate) data, keeping only the first occurrence.</strong>
 
-Data Tab → Data Tools Group → Remove Duplicates
+<strong>Data Tab → Data Tools Group → Remove Duplicates</strong>
 
 ## 📘Flash Fill:
 
-Flash Fill is an Excel feature that automatically fills data by recognizing a pattern.
+<strong>Flash Fill</strong> is an Excel feature that <strong>automatically fills data by recognizing a pattern</strong>.
 
-You only need to give Excel one or two examples, and it figures out the pattern and fills the remaining cells.
+You only need to give Excel <strong>one or two examples</strong>, and it figures out the pattern and fills the remaining cells.
 
-Go to:
+<strong>Go to:</strong>
 
-Data Tab → Data Tools Group → Flash Fill
+<strong>Data Tab → Data Tools Group → Flash Fill</strong>
 
-Keyboard Shortcut:   Ctrl + E
+<strong>Keyboard Shortcut:  </strong> <strong>Ctrl + E</strong>
 
 ## 📘Text to Columns:
 
-Text to Columns is an Excel feature that splits the data in one column into two or more columns.
+<strong>Text to Columns</strong> is an Excel feature that <strong>splits the data in one column into two or more columns</strong>.
 
-It separates data based on a delimiter (such as a comma, space, or hyphen) or by a fixed width.
+It separates data based on a <strong>delimiter</strong> (such as a comma, space, or hyphen) or by a <strong>fixed width</strong>.
 
-Go to:
+<strong>Go to:</strong>
 
-Data Tab → Data Tools Group → Text to Columns
+<strong>Data Tab → Data Tools Group → Text to Columns</strong>
 
 ### 📘Types of Text to Columns:
 
-Excel provides two options:
+Excel provides <strong>two options</strong>:
 
 ### 📘1. Delimited (Most Common)
 
@@ -722,72 +750,80 @@ Splits data at specific character positions instead of using a delimiter.
 
 ## 📘SUMIF():
 
-The SUMIF function in Microsoft Excel is used to add (sum) numbers only when a specific condition is met.
+The <strong>SUMIF</strong> function in <strong>Microsoft Excel</strong> is used to <strong>add (sum) numbers only when a specific condition is met</strong>.
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =SUMIF(range, criteria, [sum_range])
 ```
 
-range → The cells where Excel checks the condition.
+</strong>
 
-criteria → The condition that must be true.
+<strong>range</strong> → The cells where Excel checks the condition.
 
-sum\_range  → The cells whose values will be added if the condition is true. (Optional)
+<strong>criteria</strong> → The condition that must be true.
+
+<strong>sum\_range</strong>  → The cells whose values will be added if the condition is true. (Optional)
 
 ### 📘wildcards character:
 
-In Excel, wildcards are special characters used in functions like SUMIF(), COUNTIF(), AVERAGEIF(), SUMIFS(), etc., to match text patterns instead of exact text.
+In Excel, <strong>wildcards</strong> are special characters used in functions like SUMIF(), COUNTIF(), AVERAGEIF(), SUMIFS(), etc., to match text patterns instead of exact text.
 
-3 wildcard characters.
+<strong>3 wildcard characters</strong>.
 
-| Wildcard | Meaning | Example |
+| <strong>Wildcard</strong> | <strong>Meaning</strong> | <strong>Example</strong> |
 | --- | --- | --- |
 | \* | Any number of characters (including none) | "A\*" |
 | ? | Exactly one character | "E00?" |
 | \~ | Escapes a wildcard (\* or ?) so Excel treats it as a normal character | "\*\~\*\*" |
 
-| Condition | Example Formula | Purpose |
+| <strong>Condition</strong> | <strong>Example Formula</strong> | <strong>Purpose</strong> |
 | --- | --- | --- |
-| Equal to Text | =SUMIF(C2:C21,"Sales",H2:H21) | Sum Bonus of Sales department |
-| Equal to Number | =SUMIF(I2:I21,2,G2:G21) | Sum Salary where Leave Days = 2 |
-| Greater Than | =SUMIF(F2:F21,"&gt;60000") | Sum Actual Sales &gt; 60000 |
-| Less Than | =SUMIF(H2:H21,"&lt;5000") | Sum Bonus &lt; 5000 |
-| Greater Than or Equal To | =SUMIF(G2:G21,"&gt;=80000") | Sum Salary ≥ 80000 |
-| Less Than or Equal To | =SUMIF(I2:I21,"&lt;=2") | Sum Leave Days ≤ 2 |
-| Not Equal To | =SUMIF(C2:C21,"&lt;&gt;Finance",H2:H21) | Sum Bonus except Finance |
-| Cell Reference | =SUMIF(C2:C21,O16,G2:G21) | Sum Salary based on value in O16 |
-| Comparison with Cell | =SUMIF(G2:G21,"&gt;"&amp;O18) | Sum Salary greater than O18 |
-| Starts With | =SUMIF(B2:B21,"A\*",G2:G21) | Sum Salary whose Names starting with A |
-| Ends With | =SUMIF(C2:C21,"\*es",H2:H21) | Sum Bonus whose Departments ending with "es" |
-| Contains | =SUMIF(B2:B21,"\*ra\*",G2:G21) | Sum Salary Whose Names containing "ra" |
-| One Character | =SUMIF(A2:A21,"E00?",G2:G21) | Sum Salary whose Employee IDs E001–E009 |
-| Escape Wildcard | =SUMIF(J2:J21,"Yes\~\*",I2:I21) | Sum Leave Days Whose Match literal match with  ”Yes\*” |
+| <strong>Equal to Text</strong> | =SUMIF(C2:C21,"Sales",H2:H21) | Sum Bonus of Sales department |
+| <strong>Equal to Number</strong> | =SUMIF(I2:I21,2,G2:G21) | Sum Salary where Leave Days = 2 |
+| <strong>Greater Than</strong> | =SUMIF(F2:F21,"&gt;60000") | Sum Actual Sales &gt; 60000 |
+| <strong>Less Than</strong> | =SUMIF(H2:H21,"&lt;5000") | Sum Bonus &lt; 5000 |
+| <strong>Greater Than or Equal To</strong> | =SUMIF(G2:G21,"&gt;=80000") | Sum Salary ≥ 80000 |
+| <strong>Less Than or Equal To</strong> | =SUMIF(I2:I21,"&lt;=2") | Sum Leave Days ≤ 2 |
+| <strong>Not Equal To</strong> | =SUMIF(C2:C21,"&lt;&gt;Finance",H2:H21) | Sum Bonus except Finance |
+| <strong>Cell Reference</strong> | =SUMIF(C2:C21,O16,G2:G21) | Sum Salary based on value in O16 |
+| <strong>Comparison with Cell</strong> | =SUMIF(G2:G21,"&gt;"&amp;O18) | Sum Salary greater than O18 |
+| <strong>Starts With</strong> | =SUMIF(B2:B21,"A\*",G2:G21) | Sum Salary whose Names starting with A |
+| <strong>Ends With</strong> | =SUMIF(C2:C21,"\*es",H2:H21) | Sum Bonus whose Departments ending with "es" |
+| <strong>Contains</strong> | =SUMIF(B2:B21,"\*ra\*",G2:G21) | Sum Salary Whose Names containing "ra" |
+| <strong>One Character</strong> | =SUMIF(A2:A21,"E00?",G2:G21) | Sum Salary whose Employee IDs E001–E009 |
+| <strong>Escape Wildcard</strong> | =SUMIF(J2:J21,"Yes\~\*",I2:I21) | Sum Leave Days Whose Match literal match with  ”Yes\*” |
 
 ## 📘SUMIFS():
 
-The SUMIFS function in Microsoft Excel is used to add (sum) numbers only when one or more conditions are met. SUMIFS() can check multiple criteria.
+The <strong>SUMIFS</strong> function in Microsoft Excel is used to add (sum) numbers <strong>only when one or more conditions are met</strong>. SUMIFS() can check <strong>multiple criteria</strong>.
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =SUMIFS(sum_range, criteria_range1, criteria1, [criteria_range2], [criteria2], ...)
 ```
 
-- sum\_range → The cells whose values will be added.
+</strong>
 
-- criteria\_range1 → The cells where Excel checks the first condition.
+- <strong>sum\_range</strong> → The cells whose values will be added.
 
-- criteria1 → The first condition that must be true.
+- <strong>criteria\_range1</strong> → The cells where Excel checks the first condition.
 
-- criteria\_range2 → The cells where Excel checks the second condition. (Optional)
+- <strong>criteria1</strong> → The first condition that must be true.
 
-- criteria2 → The second condition. (Optional)
+- <strong>criteria\_range2</strong> → The cells where Excel checks the second condition. (Optional)
 
-Note: In SUMIFS(), sum\_range comes first, unlike SUMIF().
+- <strong>criteria2</strong> → The second condition. (Optional)
 
-| Condition | Example Formula | Purpose |
+<strong>Note:</strong> In SUMIFS(), <strong>sum\_range comes first</strong>, unlike SUMIF().
+
+| <strong>Condition</strong> | <strong>Example Formula</strong> | <strong>Purpose</strong> |
 | --- | --- | --- |
 | Two Text Conditions | =SUMIFS(H2:H21,C2:C21,"Sales",D2:D21,"West") | Sum Bonus of Sales department in West region |
 | Text + Number | =SUMIFS(G2:G21,C2:C21,"IT",I2:I21,2) | Sum Salary of IT employees with 2 leave days |
@@ -810,21 +846,25 @@ Note: In SUMIFS(), sum\_range comes first, unlike SUMIF().
 
 ## 📘COUNT()
 
-The COUNT function counts only numeric values in a range. It ignores text, blank cells, logical values (TRUE/FALSE), and errors.
+The <strong>COUNT</strong> function counts <strong>only numeric values</strong> in a range. It ignores text, blank cells, logical values (TRUE/FALSE), and errors.
 
-Syntax
+<strong>Syntax</strong>
+
+<strong>
 
 ```excel
 =COUNT(value1, [value2], ...)
 ```
 
-- value1 → First cell, range, or value to count.
+</strong>
 
-- value2 → (Optional) Additional cells, ranges, or values.
+- <strong>value1</strong> → First cell, range, or value to count.
+
+- <strong>value2</strong> → (Optional) Additional cells, ranges, or values.
 
 ## 📘COUNTA():
 
-The COUNTA function counts all non-empty cells.
+The COUNTA function <strong>counts</strong> <strong>all non-empty cells</strong>.
 
 It counts:
 
@@ -840,50 +880,62 @@ It counts:
 
 - Formulas returning values
 
-It ignores only blank cells.
+<strong>It ignores only blank cells.</strong>
 
-Syntax
+<strong>Syntax</strong>
+
+<strong>
 
 ```excel
 =COUNTA(value1,[value2],...)
 ```
 
+</strong>
+
 ## 📘COUNTBLANK()
 
-The COUNTBLANK function counts the number of blank cells in a range.
+The COUNTBLANK function <strong>counts the number of blank cells in a range.</strong>
 
-Syntax
+<strong>Syntax</strong>
+
+<strong>
 
 ```excel
 =COUNTBLANK(range)
 ```
 
+</strong>
+
 ### 📘Summary:
 
 |  |  |
 | --- | --- |
-| COUNTIF | Cells matching one condition |
-| COUNTIFS | Cells matching multiple conditions |
-| COUNT | Numbers only |
-| COUNTA | All non-empty cells |
-| COUNTBLANK | Blank cells |
+| <strong>COUNTIF</strong> | <strong>Cells matching one condition</strong> |
+| <strong>COUNTIFS</strong> | <strong>Cells matching multiple conditions</strong> |
+| <strong>COUNT</strong> | <strong>Numbers only</strong> |
+| <strong>COUNTA</strong> | <strong>All non-empty cells</strong> |
+| <strong>COUNTBLANK</strong> | <strong>Blank cells</strong> |
 |  |  |
 
 ## 📘COUNTIF()
 
-The COUNTIF function counts cells that meet one condition.
+The <strong>COUNTIF</strong> function counts cells that meet <strong>one condition</strong>.
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =COUNTIF(range,criteria)
 ```
 
-- range → Cells where Excel checks the condition.
+</strong>
 
-- criteria → Condition to count.
+- <strong>range</strong> → Cells where Excel checks the condition.
 
-| Condition | Example Formula | Purpose |
+- <strong>criteria</strong> → Condition to count.
+
+| <strong>Condition</strong> | <strong>Example Formula</strong> | <strong>Purpose</strong> |
 | --- | --- | --- |
 | Equal to Text | =COUNTIF(C2:C21,"Sales") | Count Sales department employees |
 | Equal to Number | =COUNTIF(I2:I21,2) | Count employees with 2 leave days |
@@ -902,24 +954,28 @@ Syntax:
 
 ## 📘COUNTIFS():
 
-The COUNTIFS function counts cells that satisfy multiple conditions.
+The <strong>COUNTIFS</strong> function <strong>counts cells that satisfy</strong> <strong>multiple conditions</strong>.
 
 All conditions must be TRUE.
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =COUNTIFS(criteria_range1,criteria1,
           criteria_range2,criteria2,...)
 ```
 
-- criteria\_range1 → First range.
+</strong>
 
-- criteria1 → First condition.
+- <strong>criteria\_range1</strong> → First range.
+
+- <strong>criteria1</strong> → First condition.
 
 - Additional ranges and conditions can be added.
 
-| Condition | Example Formula | Purpose |
+| <strong>Condition</strong> | <strong>Example Formula</strong> | <strong>Purpose</strong> |
 | --- | --- | --- |
 | Two Text Conditions | =COUNTIFS(C2:C21,"Sales",D2:D21,"West") | Count employees in Sales department and West region |
 | Text + Number | =COUNTIFS(C2:C21,"IT",I2:I21,2) | Count IT employees with 2 leave days |
@@ -937,21 +993,25 @@ Syntax:
 
 ## 📘AVERAGEIF()
 
-The AVERAGEIF function calculates the average of cells that meet one condition.
+The <strong>AVERAGEIF</strong> function calculates the average of cells that meet <strong>one condition</strong>.
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =AVERAGEIF(range,criteria,[average_range])
 ```
 
-- range → Cells where Excel checks the condition.
+</strong>
 
-- criteria → Condition to evaluate.
+- <strong>range</strong> → Cells where Excel checks the condition.
 
-- average\_range → Cells whose values will be averaged. (If omitted, Excel averages the range itself.)
+- <strong>criteria</strong> → Condition to evaluate.
 
-| Condition | Example Formula | Purpose |
+- <strong>average\_range</strong> → Cells whose values will be averaged. (If omitted, Excel averages the range itself.)
+
+| <strong>Condition</strong> | <strong>Example Formula</strong> | <strong>Purpose</strong> |
 | --- | --- | --- |
 | Equal to Text | =AVERAGEIF(C2:C21,"Sales",F2:F21) | Average Actual Sales of Sales department employees |
 | Equal to Number | =AVERAGEIF(I2:I21,2,G2:G21) | Average Salary of employees with 2 leave days |
@@ -970,11 +1030,13 @@ Syntax:
 
 ## 📘AVERAGEIFS()
 
-The AVERAGEIFS function calculates the average of cells that satisfy multiple conditions.
+The <strong>AVERAGEIFS</strong> function calculates the average of cells that satisfy <strong>multiple conditions</strong>.
 
-All conditions must be TRUE.
+All conditions must be <strong>TRUE</strong>.
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =AVERAGEIFS(average_range,
@@ -982,15 +1044,17 @@ Syntax:
             criteria_range2,criteria2,...)
 ```
 
-- average\_range → Cells to average.
+</strong>
 
-- criteria\_range1 → First range to evaluate.
+- <strong>average\_range</strong> → Cells to average.
 
-- criteria1 → First condition.
+- <strong>criteria\_range1</strong> → First range to evaluate.
+
+- <strong>criteria1</strong> → First condition.
 
 - Additional ranges and conditions can be added.
 
-| Condition | Example Formula | Purpose |
+| <strong>Condition</strong> | <strong>Example Formula</strong> | <strong>Purpose</strong> |
 | --- | --- | --- |
 | Two Text Conditions | =AVERAGEIFS(F2:F21,C2:C21,"Sales",D2:D21,"West") | Average Actual Sales of Sales department employees in West region |
 | Text + Number | =AVERAGEIFS(G2:G21,C2:C21,"IT",I2:I21,2) | Average Salary of IT employees with 2 leave days |
@@ -1008,100 +1072,124 @@ Syntax:
 
 ## 📘LEFT()
 
-The LEFT function extracts a specified number of characters from the beginning (left side) of a text string.
+The LEFT function extracts a specified number of characters from the <strong>beginning (left side)</strong> of a text string.
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =LEFT(text,[num_chars])
 ```
 
-- text → The text string to extract from.
+</strong>
 
-- num\_chars → Number of characters to return from the left. (Optional; default is 1.)
+- <strong>text </strong>→ The text string to extract from.
+
+- <strong>num\_chars</strong> → Number of characters to return from the left. (Optional; default is 1.)
 
 ## 📘RIGHT()
 
-The RIGHT function extracts a specified number of characters from the end (right side) of a text string.
+The RIGHT function extracts a specified number of characters from the <strong>end (right side)</strong> of a text string.
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =RIGHT(text,[num_chars])
 ```
 
-- text → The text string to extract from.
+</strong>
 
-- num\_chars → Number of characters to return from the right. (Optional; default is 1.)
+- <strong>text</strong> → The text string to extract from.
+
+- <strong>num\_chars</strong> → Number of characters to return from the right. (Optional; default is 1.)
 
 ## 📘MID()
 
-The MID function extracts a specified number of characters from the middle of a text string.
+The MID function extracts a specified number of characters from the <strong>middle</strong> of a text string.
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =MID(text,start_num,num_chars)
 ```
 
-- text → The text string.
+</strong>
 
-- start\_num → Position of the first character to extract.
+- <strong>text</strong> → The text string.
 
-- num\_chars → Number of characters to return.
+- <strong>start\_num </strong>→ Position of the first character to extract.
+
+- <strong>num\_chars</strong> → Number of characters to return.
 
 ## 📘FIND()
 
-The FIND function returns the position of the text string.
+The FIND function returns the <strong>position of the text string.</strong>
 
-- It is case-sensitive.
+- It is<strong> case-sensitive.</strong>
 
-- It does not support wildcards (\* or ?).
+- It <strong>does not support wildcards (\* or ?).</strong>
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =FIND(find_text,within_text,[start_num])
 ```
 
-- find\_text → Text to search for.
+</strong>
 
-- within\_text → Text in which to search.
+- <strong>find\_text </strong>→ Text to search for.
 
-- start\_num → (Optional) Position from which to start searching. Default is 1.
+- <strong>within\_text</strong> → Text in which to search.
+
+- <strong>start\_num</strong> → (Optional) Position from which to start searching. Default is 1.
 
 ## 📘REPT():
 
-The REPT function in Microsoft Excel is a text function that repeats a specific text or character a given number of times.
+The REPT function in Microsoft Excel is a text function that <strong>repeats a specific text or character a given number of times.</strong>
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =REPT(text, number_times)
 ```
 
+</strong>
+
 ## 📘SUBSTITUTE():
 
-The SUBSTITUTE function in Excel is used to replace specific text inside a cell with new text.
+The SUBSTITUTE function in Excel is<strong> used to replace specific text inside a cell with new text.</strong>
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =SUBSTITUTE(text, old_text, new_text, [instance_num])
 ```
 
+</strong>
+
 |  |  |
 | --- | --- |
-| text | The cell or text where you want to make a change |
-| old\_text | The text you want to remove/replace |
-| new\_text | The replacement text |
-| instance\_num (optional) | Which occurrence you want to replace |
+| <strong>text</strong> | The cell or text where you want to make a change |
+| <strong>old\_text</strong> | The text you want to remove/replace |
+| <strong>new\_text</strong> | The replacement text |
+| <strong>instance\_num (optional)</strong> | Which occurrence you want to replace |
 
 ## 📘Cell Reference:
 
-A cell reference is the address of a cell in Excel.
+A <strong>cell reference</strong> is the address of a cell in Excel.
 
-There are three types:
+There are <strong>three types</strong>:
 
 1. Relative Reference (A1)
 
@@ -1111,41 +1199,41 @@ There are three types:
 
 ### 📘1. Relative Reference
 
-A relative reference changes automatically when you copy a formula to another cell.
+A <strong>relative reference</strong> changes automatically when you copy a formula to another cell.
 
-Excel assumes:The formula should always use the cells in the same relative position.
+<strong>Excel assumes:The formula should always use the cells in the same relative position.</strong>
 
 ### 📘2. Absolute Reference:
 
-An absolute reference never changes, even when you copy the formula.
+An <strong>absolute reference never changes</strong>, even when you copy the formula.
 
-It uses dollar signs ($).
+It uses <strong>dollar signs ($)</strong>.
 
-Example:=$A$1
+<strong>Example:=$A$1</strong>
 
 The $ tells Excel:
 
-Always use this exact cell.
+<strong>Always use this exact cell.</strong>
 
-Shortcut:- Press F4
+<strong>Shortcut:- Press F4</strong>
 
 ### 📘3. Mixed Reference:
 
-A mixed reference is a combination of relative and absolute references.
+A <strong>mixed reference</strong> is a combination of <strong>relative</strong> and <strong>absolute references</strong>.
 
 It means:
 
-- One part of the cell reference is locked
+- <strong>One part of the cell reference is locked</strong>
 
-- The other part can change
+- <strong>The other part can change</strong>
 
-A mixed reference uses only one dollar sign ($).
+A mixed reference uses only <strong>one dollar sign ($)</strong>.
 
 There are two types:
 
-1. Column Locked → $A1
+1. <strong>Column Locked</strong> → $A1
 
-2. Row Locked → A$1
+2. <strong>Row Locked</strong> → A$1
 
 In $A1:
 
@@ -1155,39 +1243,47 @@ In $A1:
 
 ## 📘INDEX:
 
-The INDEX function returns a value from a table based on its row and column number.
+The <strong>INDEX</strong> <strong>function returns a value</strong> from a table based on its row and column number.
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =INDEX(array, row_num, [column_num])
 ```
 
-- array = the range containing data
+</strong>
 
-- row\_num = row number inside the range
+- <strong>array</strong> = the range containing data
 
-- column\_num = column number inside the range (optional if only one column)
+- <strong>row\_num</strong> = row number inside the range
+
+- <strong>column\_num</strong> = column number inside the range (optional if only one column)
 
 ## 📘MATCH:
 
-MATCH finds the position of something in a row or column.
+MATCH finds the <strong>position</strong> of something in a row or column.
 
-It does not return the value.
+It <strong>does not return the value.</strong>
 
 It returns the location (position).
 
-Syntax
+<strong>Syntax</strong>
+
+<strong>
 
 ```excel
 =MATCH(lookup_value, lookup_array, [match_type])
 ```
 
-- lookup\_value = what you're searching for
+</strong>
 
-- lookup\_array = where to search
+- <strong>lookup\_value</strong> = what you're searching for
 
-- match\_type
+- <strong>lookup\_array</strong> = where to search
+
+- <strong>match\_type</strong>
 
     - 0 = Exact match (most common)
 
@@ -1195,212 +1291,240 @@ Syntax
 
     - -1 = Greater than (sorted descending)
 
-Usually use 0.
+Usually use <strong>0</strong>.
 
 ## 📘FREQUENCY
 
-FREQUENCY function in Excel is used to count how many numbers fall within specific ranges (called bins). It is commonly used in statistics, exam result analysis, sales analysis, and age grouping.
+<strong>FREQUENCY</strong> function in Excel is used to <strong>count how many numbers fall within specific ranges (called bins)</strong>. It is commonly <strong>used in statistics, exam result analysis, sales analysis, and age grouping</strong>.
 
-Syntax
+<strong>Syntax</strong>
+
+<strong>
 
 ```excel
 =FREQUENCY(data_array, bins_array)
 ```
 
-- data\_array – The list of numbers you want to analyze.
+</strong>
 
-- bins\_array – The upper limits of the groups (bins).
+- <strong>data\_array</strong> – The list of numbers you want to analyze.
 
-Excel 365 or Excel 2021:- Enter. The results will spill automatically.
+- <strong>bins\_array</strong> – The upper limits of the groups (bins).
 
-Older versions of Excel :- Ctrl + Shift + Enter.
+<strong>Excel 365 or Excel 2021</strong>:- <strong>Enter</strong>. The results will spill automatically.
 
-Example :
+<strong>Older versions of Excel </strong>:- <strong>Ctrl + Shift + Enter</strong>.
 
-- How many students scored 0–40?
+<strong>Example :</strong>
 
-- How many scored 41–60?
+- How many students scored <strong>0–40</strong>?
 
-- How many scored 61–80?
+- How many scored <strong>41–60</strong>?
 
-- How many scored 81–100?
+- How many scored <strong>61–80</strong>?
 
-Instead of counting manually, the FREQUENCY function does it automatically.
+- How many scored <strong>81–100</strong>?
 
-We will create the bins(Upper Limit)
+Instead of counting manually, the <strong>FREQUENCY</strong> function does it automatically.
 
-40
+We will create the <strong>bins(Upper Limit)</strong>
 
-60
+<strong>40</strong>
 
-80
+<strong>60</strong>
 
-100
+<strong>80</strong>
+
+<strong>100</strong>
 
 Excel counts them like this:
 
-| Result Position | Numbers Counted |
+| <strong>Result Position</strong> | <strong>Numbers Counted</strong> |
 | --- | --- |
-| First | ≤40 |
-| Second | &gt;40 and ≤60 |
-| Third | &gt;60 and ≤80 |
-| Fourth | &gt;80 and ≤100 |
-| Fifth | &gt;100 |
+| <strong>First</strong> | ≤40 |
+| <strong>Second</strong> | &gt;40 and ≤60 |
+| <strong>Third</strong> | &gt;60 and ≤80 |
+| <strong>Fourth</strong> | &gt;80 and ≤100 |
+| <strong>Fifth</strong> | &gt;100 |
 
-Note:- There is one extra result. Excel always returns an extra count for values greater than the largest bin.
+<strong>Note:- </strong>There is <strong>one extra result</strong>. Excel always returns an extra count for values <strong>greater than the largest bin</strong>.
 
-- If there are 4 bins, Excel returns 5 counts.
+- If there are <strong>4 bins</strong>, Excel returns <strong>5 counts</strong>.
 
-- Only the numeric values (10, 20, and 40) are counted.
+- <strong>Only the numeric values </strong>(10, 20, and 40) are counted.
 
-- Always list bins in ascending order (e.g., 20, 40, 60, 80). Unsorted bins can produce unexpected results.
+- <strong>Always list bins in ascending order </strong>(e.g., 20, 40, 60, 80). Unsorted bins can produce unexpected results.
 
 - FREQUENCY returns an array of counts, not a single value.
 
 ## 📘LOOKUP
 
-Excel's LOOKUP functions are used to find a value in one place and return a related value from another place.
+Excel's <strong>LOOKUP</strong> functions are used to <strong>find a value in one place and return a related value from another place</strong>.
 
-Syntax
+<strong>Syntax</strong>
+
+<strong>
 
 ```excel
 =LOOKUP(lookup_value, lookup_vector, result_vector)
 ```
 
-- lookup\_value → What you want to find.
+</strong>
 
-- lookup\_vector → Where Excel searches.
+- <strong>lookup\_value</strong> → What you want to find.
 
-- result\_vector → What Excel returns.
+- <strong>lookup\_vector</strong> → Where Excel searches.
+
+- <strong>result\_vector</strong> → What Excel returns.
 
 ## 📘VLOOKUP
 
-VLOOKUP stands for Vertical Lookup.
+<strong>VLOOKUP</strong> stands for <strong>Vertical Lookup</strong>.
 
-It searches for a value in the first column of a table and returns a value from another column in the same row.
+It searches for a value in the <strong>first column</strong> of a table and returns a value from another column in the <strong>same row</strong>.
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])
 ```
 
-- lookup\_value:-The value you want to find.
+</strong>
 
-- table\_array:-The range that contains your data.
+- <strong>lookup\_value:-</strong>The value you want to find.
 
-- col\_index\_num:-The column number (within the selected table)   from which you want to return a value.
+- <strong>table\_array:-</strong>The range that contains your data.
 
-- range\_lookup:-This tells Excel whether you want an exact or approximate match.
+- <strong>col\_index\_num:-</strong>The column number (within the selected table)   from which you want to return a value.
 
-FALSE (0) (Recommended):-Finds the exact match.
+- <strong>range\_lookup:-</strong>This tells Excel whether you want an exact or approximate match.
 
-TRUE (1):-Finds the closest match.
+<strong>FALSE (0) (Recommended):-</strong>Finds the exact match.
+
+<strong>TRUE (1):-</strong>Finds the closest match.
 
 The first column must be sorted in ascending order.
 
 ### 📘Limitations of VLOOKUP:-
 
-1. Searches only from left to right.
+1. <strong>Searches only from left to right.</strong>
 
     - The lookup value must be in the first column of the selected table.
 
-2. Column numbers are fixed.
+2. <strong>Column numbers are fixed.</strong>
 
     - If you insert a new column into the table, the col\_index\_num may need to be updated.
 
-3. Returns only the first matching value.
+3. <strong>Returns only the first matching value.</strong>
 
     - If there are duplicate lookup values, VLOOKUP returns the first one it finds.
 
 ## 📘IFERROR()
 
-IFERROR is an Excel function that lets you display a custom value or message instead of an error.
+<strong>IFERROR</strong> is an Excel function that lets you<strong> display a custom value or message instead of an error</strong>.
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =IFERROR(value, value_if_error)
 ```
 
-- value: The formula or expression you want Excel to evaluate.
+</strong>
 
-- value\_if\_error: What Excel should display if the formula returns an error.
+- <strong>value</strong>: The formula or expression you want Excel to evaluate.
+
+- <strong>value\_if\_error</strong>: What Excel should display if the formula returns an error.
 
 ## 📘Nested VLOOKUP:
 
-A Nested VLOOKUP means using one VLOOKUP inside another VLOOKUP. The result of the first VLOOKUP becomes the input for the second VLOOKUP.
+A <strong>Nested VLOOKUP</strong> means <strong>using one VLOOKUP inside another VLOOKUP</strong>. The result of the first VLOOKUP becomes the input for the second VLOOKUP.
 
 1. Find some information using the first VLOOKUP.
 
 2. Use that information to find another piece of information with the second VLOOKUP.
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =VLOOKUP( VLOOKUP(FirstLookupValue, FirstTable, ColumnNumber, FALSE), SecondTable, ColumnNumber, FALSE )
 ```
 
-The inner VLOOKUP retrieves an intermediate value (such as a department ID or product code), and the outer VLOOKUP uses that value to retrieve the final result. This is useful whenever your data is connected through multiple lookup tables.
+</strong>
+
+The <strong>inner VLOOKUP</strong> retrieves an intermediate value (such as a department ID or product code), and the <strong>outer VLOOKUP</strong> uses that value to retrieve the final result. This is useful whenever your data is connected through multiple lookup tables.
 
 ## 📘CHOOSE()
 
-The CHOOSE() function in Excel lets you pick one value from a list based on a number.
+The <strong>CHOOSE()</strong> function in Excel lets you <strong>pick one value from a list based on a number</strong>.
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =CHOOSE(index_num, value1, [value2], [value3], ...)
 ```
 
-- index\_num → The position of the item you want (1, 2, 3, ...)
+</strong>
 
-- value1 → First option
+- <strong>index\_num</strong> → The position of the item you want (1, 2, 3, ...)
 
-- value2 → Second option
+- <strong>value1</strong> → First option
 
-- value3 → Third option
+- <strong>value2</strong> → Second option
 
-- You can provide up to 254 values.
+- <strong>value3</strong> → Third option
+
+- You can provide up to <strong>254 values</strong>.
 
 ## 📘XLOOKUP
 
 XLOOKUP is a modern lookup function in Excel that is more powerful and flexible than VLOOKUP.  
- It searches for a value in one column (or row) and returns the corresponding value from another column (or row).
+ <strong>It searches for a value in one column (or row) and returns the corresponding value from another column (or row).</strong>
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =XLOOKUP(lookup_value, lookup_array, return_array, [if_not_found], [match_mode], [search_mode])
 ```
 
-- lookup\_value:- The value you want to find.
+</strong>
 
-- lookup\_array:-The column or row where Excel will search for the lookup value.
+- <strong>lookup\_value:- </strong>The value you want to find.
 
-- return\_array:-The column or row from which you want the result.
+- <strong>lookup\_array:-</strong>The column or row where Excel will search for the lookup value.
 
-- \[if\_not\_found\] (Optional):-The message or value to display if the lookup value is not found.
+- <strong>return\_array:-</strong>The column or row from which you want the result.
 
-- \[match\_mode\] (Optional):-Specifies how Excel matches the lookup value.
+- <strong>\[if\_not\_found\] (Optional):-</strong>The message or value to display if the lookup value is not found.
 
-| Value | Meaning |
+- <strong>\[match\_mode\] (Optional):-</strong>Specifies how Excel matches the lookup value.
+
+| <strong>Value</strong> | <strong>Meaning</strong> |
 | --- | --- |
-| 0 | Exact match (Default) |
-| -1 | Exact match or next smaller value |
-| 1 | Exact match or next larger value |
-| 2 | Wildcard match (\*, ?, \~) |
+| <strong>0</strong> | Exact match (Default) |
+| <strong>-1</strong> | Exact match or next smaller value |
+| <strong>1</strong> | Exact match or next larger value |
+| <strong>2</strong> | Wildcard match (\*, ?, \~) |
 
-- \[search\_mode\] (Optional):-Specifies the search direction.
+- <strong>\[search\_mode\] (Optional):-</strong>Specifies the search direction.
 
-| Value | Meaning |
+| <strong>Value</strong> | <strong>Meaning</strong> |
 | --- | --- |
-| 1 | Search from first to last (Default) |
-| -1 | Search from last to first |
-| 2 | Binary search (Ascending sorted data) |
-| -2 | Binary search (Descending sorted data) |
+| <strong>1</strong> | Search from first to last (Default) |
+| <strong>-1</strong> | Search from last to first |
+| <strong>2</strong> | Binary search (Ascending sorted data) |
+| <strong>-2</strong> | Binary search (Descending sorted data) |
 
-| VLOOKUP | XLOOKUP |
+| <strong>VLOOKUP</strong> | <strong>XLOOKUP</strong> |
 | --- | --- |
 | Searches only left to right | Searches left, right, up, or down |
 | Lookup value must be in the first column | Lookup value can be in any column or row |
@@ -1412,72 +1536,76 @@ Syntax:
 
 ## 📘HLOOKUP
 
-HLOOKUP stands for Horizontal Lookup.
+<strong>HLOOKUP</strong> stands for <strong>Horizontal Lookup</strong>.
 
-It searches for a value in the first row of a table and returns a value from another row in the same column.
+It searches for a value in the <strong>first row</strong> of a table and returns a value from another row in the same column.
 
-Syntax:
+<strong>Syntax:</strong>
+
+<strong>
 
 ```excel
 =HLOOKUP(lookup_value, table_array, row_index_num, [range_lookup])
 ```
 
-lookup\_value:- The value you want to find.
+</strong>
 
-table\_array:- The range that contains your data.
+<strong>lookup\_value:</strong>- The value you want to find.
 
-row\_index\_num:- The row number (within the selected table) from which you want to return a value.
+<strong>table\_array:</strong>- The range that contains your data.
 
-range\_lookup:- This tells Excel whether you want an exact or approximate match.
+<strong>row\_index\_num:</strong>- The row number (within the selected table) from which you want to return a value.
 
-FALSE (0) (Recommended):- Finds the exact match.
+<strong>range\_lookup:</strong>- This tells Excel whether you want an exact or approximate match.
 
-TRUE (1):- Finds the closest match.  
+<strong>FALSE (0) (Recommended):</strong>- Finds the exact match.
+
+<strong>TRUE (1):</strong>- Finds the closest match.  
  The first row must be sorted in ascending order.
 
 ### 📘Limitations of HLOOKUP:-
 
-- Searches only from top to bottom.
+- Searches only from <strong>top to bottom</strong>.
 
-- The lookup value must be in the first row of the selected table.
+- The lookup value must be in the <strong>first row</strong> of the selected table.
 
 - Row numbers are fixed.
 
-- If you insert a new row into the table, the row\_index\_num may need to be updated.
+- If you insert a new row into the table, the <strong>row\_index\_num</strong> may need to be updated.
 
-- Returns only the first matching value.
+- Returns only the <strong>first matching value</strong>.
 
-- If there are duplicate lookup values, HLOOKUP returns the first one it finds.
+- If there are duplicate lookup values, <strong>HLOOKUP</strong> returns the first one it finds.
 
 Raw Data → Data Cleaning → Excel Table → Formulas → PivotTables → PivotCharts → Slicers → Dashboard → Insights
 
 ## 📘Essential Formulas
 
-1. Find the total Sales.   – 39262877.5
+1. Find the total Sales.   – <strong>39262877.5</strong>
 
-2. Find the total Profit.   – 6872139.81
+2. Find the total Profit.   – <strong>6872139.81</strong>
 
-3. Find the average Discount.  – 0.250
+3. Find the average Discount.  – <strong>0.250</strong>
 
-4. Find the highest Sales.  – 4999.87
+4. Find the highest Sales.  – <strong>4999.87</strong>
 
-5. Find the lowest Profit. – 5.76
+5. Find the lowest Profit. –<strong> 5.76</strong>
 
 ## 📘IF Function
 
-1. If Profit &gt; 500, display "High Profit", otherwise "Low Profit".
+1. If Profit &gt; 500, display <strong>"High Profit"</strong>, otherwise <strong>"Low Profit"</strong>.
 
-2. If Discount is greater than 0.30 (30%), display "Heavy Discount", otherwise "Normal Discount".
+2. If Discount is greater than 0.30 <strong>(30%)</strong>, display <strong>"Heavy Discount"</strong>, otherwise <strong>"Normal Discount"</strong>.
 
 ## 📘IF with AND &amp; OR
 
-1. If Sales &gt; 4000 AND Profit &gt; 800, display "Excellent Order".
+1. If Sales &gt; 4000 AND Profit &gt; 800, display <strong>"Excellent Order"</strong>.
 
-2. If Payment Mode is Card OR UPI, display "Digital Payment", otherwise "Cash Payment".
+2. If Payment Mode is Card OR UPI, display <strong>"Digital Payment"</strong>, otherwise <strong>"Cash Payment"</strong>.
 
 ## 📘Nested IF
 
-Classify Profit:
+<strong>Classify Profit:</strong>
 
 - Above 1000 → Excellent
 
@@ -1485,7 +1613,7 @@ Classify Profit:
 
 - Below 500 → Average
 
-Classify Discount:
+<strong>Classify Discount:</strong>
 
 - Above 0.40 → High
 
@@ -1495,7 +1623,7 @@ Classify Discount:
 
 ## 📘IFS Function
 
-Use IFS to categorize Quantity:
+<strong>Use IFS to categorize Quantity:</strong>
 
 - 1–3 → Small
 
@@ -1559,31 +1687,31 @@ Use IFS to categorize Quantity:
 
 ## 📘SUMIF
 
-1. Calculate total Sales for Electronics.   – 8017582.88
+1. Calculate total Sales for Electronics.   – <strong>8017582.88</strong>
 
-2. Calculate total Profit for Bangalore.  –1149752.99
+2. Calculate total Profit for Bangalore.  –<strong>1149752.99</strong>
 
-3. Find total Quantity sold in Grocery. – 15132
+3. Find total Quantity sold in Grocery. –<strong> 15132</strong>
 
 ## 📘SUMIFS
 
-1. Total Sales where:
+1. <strong>Total Sales where:</strong>
 
     - Region = West
 
-    - Category = Electronics   – 1990544.12
+    - Category = Electronics   – <strong>1990544.12</strong>
 
-2. Total Profit where:
+2. <strong>Total Profit where:</strong>
 
     - Customer Type = Member
 
-    - Payment Mode = UPI   – 745642.83
+    - Payment Mode = UPI   – <strong>745642.83</strong>
 
-3. Total Sales where:
+3. <strong>Total Sales where:</strong>
 
     - City = Pune
 
-    - Category = Clothing  –1274783.22
+    - Category = Clothing  –<strong>1274783.22</strong>
 
 ## 📘COUNTIF
 
@@ -1623,7 +1751,7 @@ Use IFS to categorize Quantity:
 
 ## 📘FREQUENCY
 
-Create frequency bins for Sales:
+<strong>Create frequency bins for Sales:</strong>
 
 - 0–1000
 
